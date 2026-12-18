@@ -27,10 +27,10 @@ Windows 桌面客户端，把聊天室装进独立窗口，不用常开浏览器
 
 | 版本 | 文件 | 说明 |
 | --- | --- | --- |
-| 免安装版 | [小黑窝聊天室.exe](client/小黑窝聊天室.exe) | 下载后直接双击运行，不写注册表 |
-| 安装版 | [小黑窝聊天室安装程序.exe](client/小黑窝聊天室安装程序.exe) | 安装到本机，生成开始菜单与桌面快捷方式 |
+| 免安装版 | [小黑窝聊天室.exe](https://gitee.com/leader-mc/xiaoheiwo-community-y/raw/master/client/%E5%B0%8F%E9%BB%91%E7%AA%9D%E8%81%8A%E5%A4%A9%E5%AE%A4.exe) | 下载后直接双击运行，不写注册表 |
+| 安装版 | [小黑窝聊天室安装程序.exe](https://gitee.com/leader-mc/xiaoheiwo-community-y/raw/master/client/%E5%B0%8F%E9%BB%91%E7%AA%9D%E8%81%8A%E5%A4%A9%E5%AE%A4%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F.exe) | 安装到本机，生成开始菜单与桌面快捷方式 |
 
-- 直接下载：点击上表文件名即可；也可在本仓库 `client/` 目录里下载
+- 点击上表文件名即开始下载；也可以进仓库 `client/` 目录手动下载
 - 系统要求：Windows 10 / 11（64 位）
 - 若启动后白屏，请先安装 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)
 - 首次运行如被 SmartScreen 拦截，选择「更多信息 → 仍要运行」
