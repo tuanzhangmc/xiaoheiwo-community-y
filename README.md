@@ -1,10 +1,13 @@
 <p align="center"><img src="assets/logo.png" alt="小黑窝社区" width="420"></p>
 
 <p align="center">
-  <a href="https://xiaoheiwo.cn">站点</a> ·
-  <a href="https://space.bilibili.com/3546612500531513">B站主页</a> ·
-  <a href="https://gitee.com/leader-mc/xiaoheiwo-community-y/issues">反馈</a> ·
-  <a href="https://gitee.com/leader-mc/xiaoheiwo-community-y/releases">发行版</a>
+  <a href="https://xiaoheiwo.cn" title="站点"><img src="assets/icons/site.png" width="30" alt="站点"></a>
+  &nbsp;&nbsp;
+  <a href="https://space.bilibili.com/3546612500531513" title="B站主页"><img src="assets/icons/bilibili.png" width="30" alt="B站主页"></a>
+  &nbsp;&nbsp;
+  <a href="https://gitee.com/leader-mc/xiaoheiwo-community-y/issues" title="反馈"><img src="assets/icons/feedback.png" width="30" alt="反馈"></a>
+  &nbsp;&nbsp;
+  <a href="https://gitee.com/leader-mc/xiaoheiwo-community-y/releases" title="发行版"><img src="assets/icons/release.png" width="30" alt="发行版"></a>
 </p>
 
 # 小黑窝 · 妖灵社区
