@@ -49,6 +49,25 @@ Windows 桌面客户端，把聊天室装进独立窗口，不用常开浏览器
 
 一个 Issue 只写一个问题，便于跟进。功能设想、界面建议、活动提议同样欢迎。
 
+## 开发团队
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://space.bilibili.com/3546612500531513"><img src="assets/dev/tuanzhangmc.png" width="72" alt="团长MC"></a><br>
+      <b>团长MC</b><br><sub>主开发者</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://space.bilibili.com/6646656"><img src="assets/dev/xiaorong.png" width="72" alt="河亦"></a><br>
+      <b>河亦</b><br><sub>开发者</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://space.bilibili.com/1074586668"><img src="assets/dev/xianyu.png" width="72" alt="闲鱼茶酱呀"></a><br>
+      <b>闲鱼茶酱呀</b><br><sub>开发者</sub>
+    </td>
+  </tr>
+</table>
+
 ## 关于本仓库
 
 本仓库仅用于**项目介绍、问题反馈与客户端分发**，不包含站点源代码与运行数据。站点源码不在公开范围内。
