@@ -1,5 +1,12 @@
 <p align="center"><img src="assets/logo.png" alt="小黑窝社区" width="420"></p>
 
+<p align="center">
+  <a href="https://xiaoheiwo.cn">站点</a> ·
+  <a href="https://space.bilibili.com/3546612500531513">B站主页</a> ·
+  <a href="https://gitee.com/leader-mc/xiaoheiwo-community-y/issues">反馈</a> ·
+  <a href="https://gitee.com/leader-mc/xiaoheiwo-community-y/releases">发行版</a>
+</p>
+
 # 小黑窝 · 妖灵社区
 
 罗小黑主题的同人社区。集实时聊天、论坛、笔记动态、同人创作、插件市场、Live2D 桌宠、音乐播放器与影视播放于一体，一个小而完整的妖灵世界。
@@ -45,6 +52,8 @@ Windows 桌面客户端，把聊天室装进独立窗口，不用常开浏览器
 ## 关于本仓库
 
 本仓库仅用于**项目介绍、问题反馈与客户端分发**，不包含站点源代码与运行数据。站点源码不在公开范围内。
+
+开发者：团长MC（墨盒立方工作室）· [B站主页](https://space.bilibili.com/3546612500531513) · [站点](https://xiaoheiwo.cn)
 
 ## 免责声明
 
