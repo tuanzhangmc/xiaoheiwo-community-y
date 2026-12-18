@@ -16,7 +16,22 @@
 
 - 站点地址：**https://xiaoheiwo.cn**
 - 反馈与建议：本仓库 [Issues](https://gitee.com/leader-mc/xiaoheiwo-community-y/issues)
-- PC 客户端：见下方[客户端](#pc-客户端)一节
+- 客户端下载：见下方[客户端下载](#客户端下载)一节（Windows / Android）
+
+## 站点截图
+
+| 首页 | 小黑窝 |
+| --- | --- |
+| [![](assets/screens/home.jpg)](https://xiaoheiwo.cn) | [![](assets/screens/hub.jpg)](https://xiaoheiwo.cn/xiaoheiwo/pages/xiaoheiwo.html) |
+
+| 海报与立绘 | 关于我们 |
+| --- | --- |
+| [![](assets/screens/posters.jpg)](https://xiaoheiwo.cn/xiaoheiwo/pages/story.html) | [![](assets/screens/about.jpg)](https://xiaoheiwo.cn/xiaoheiwo/pages/about.html) |
+
+| 通行证与合作站点 |
+| --- |
+| [![](assets/screens/passport.jpg)](https://xiaoheiwo.cn/xiaoheiwo/account.html) |
+
 
 ## 站点功能
 
@@ -31,19 +46,32 @@
 | 桌宠 | 罗小黑 / 小黑 Live2D 桌宠，网页版与 Windows 桌面版 |
 | 其他 | 音乐播放器、影视播放页、角色与剧情档案 |
 
-## PC 客户端
+## 客户端下载
 
-Windows 桌面客户端，把聊天室装进独立窗口，不用常开浏览器。
+### PC（Windows）
+
+把聊天室装进独立窗口，不用常开浏览器。
 
 | 版本 | 文件 | 说明 |
 | --- | --- | --- |
 | 免安装版 | [小黑窝聊天室.exe](https://gitee.com/leader-mc/xiaoheiwo-community-y/raw/master/client/%E5%B0%8F%E9%BB%91%E7%AA%9D%E8%81%8A%E5%A4%A9%E5%AE%A4.exe) | 下载后直接双击运行，不写注册表 |
 | 安装版 | [小黑窝聊天室安装程序.exe](https://gitee.com/leader-mc/xiaoheiwo-community-y/raw/master/client/%E5%B0%8F%E9%BB%91%E7%AA%9D%E8%81%8A%E5%A4%A9%E5%AE%A4%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F.exe) | 安装到本机，生成开始菜单与桌面快捷方式 |
 
-- 点击上表文件名即开始下载；也可以进仓库 `client/` 目录手动下载
 - 系统要求：Windows 10 / 11（64 位）
 - 若启动后白屏，请先安装 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)
 - 首次运行如被 SmartScreen 拦截，选择「更多信息 → 仍要运行」
+
+### Android
+
+| 版本 | 文件 | 说明 |
+| --- | --- | --- |
+| 安卓版 | [小黑窝聊天室-Android.apk](https://gitee.com/leader-mc/xiaoheiwo-community-y/raw/master/client/%E5%B0%8F%E9%BB%91%E7%AA%9D%E8%81%8A%E5%A4%A9%E5%AE%A4-Android.apk) | 手机浏览器直接下载安装（约 85 KB 的轻量外壳，加载线上站点） |
+
+- 首次安装需在系统设置里允许「安装未知来源应用」
+- 若提示风险，属未上架应用商店的正常提示，选择继续安装即可
+
+点击文件名即开始下载，也可进仓库 `client/` 目录手动下载。
+
 
 ## 反馈方式
 
@@ -80,6 +108,17 @@ Windows 桌面客户端，把聊天室装进独立窗口，不用常开浏览器
 | hei-web | 罗小黑主题多功能站点（开发中） | https://bctzl.dpdbs.org |
 
 欢迎同好站点互换友链，可在 Issues 里留下站点名称、简介与地址。
+
+## 插件开发文档
+
+聊天室支持 `.mlpack` / `.ctpark` 插件，完整手册放在 `docs/`：
+
+| 文档 | 内容 |
+| --- | --- |
+| [插件开发手册](docs/plugin-developer-guide.md) | 插件结构、生命周期、可用 API、打包与上传、示例 |
+| [AI 插件开发文档](docs/AI-plugin-developer-guide.md) | 让 AI 帮你写插件：清单格式、提示词模板、常见坑 |
+
+插件做好后可在站内「插件市场」上传，或在本仓库 Issues 里附上文件与说明。
 
 ## 关于本仓库
 
