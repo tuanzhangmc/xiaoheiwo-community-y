@@ -5,7 +5,7 @@
 罗小黑主题的同人社区。集实时聊天、论坛、笔记动态、同人创作、插件市场、Live2D 桌宠、音乐播放器与影视播放于一体，一个小而完整的妖灵世界。
 
 - 站点地址：**https://xiaoheiwo.cn**
-- 反馈与建议：本仓库 [Issues](https://gitee.com/leader-mc/xiaoheiwo/issues)
+- 反馈与建议：本仓库 [Issues](https://gitee.com/leader-mc/xiaoheiwo-community-y/issues)
 - PC 客户端：见下方[客户端](#pc-客户端)一节
 
 ## 站点功能
