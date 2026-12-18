@@ -6,7 +6,7 @@
 
 - 站点地址：**https://xiaoheiwo.cn**
 - 反馈与建议：本仓库 [Issues](https://gitee.com/leader-mc/xiaoheiwo/issues)
-- PC 客户端：[Releases](https://gitee.com/leader-mc/xiaoheiwo/releases)
+- PC 客户端：见下方[客户端](#pc-客户端)一节
 
 ## 站点功能
 
@@ -27,10 +27,10 @@ Windows 桌面客户端，把聊天室装进独立窗口，不用常开浏览器
 
 | 版本 | 文件 | 说明 |
 | --- | --- | --- |
-| 免安装版 | `小黑窝聊天室.exe` | 下载后直接双击运行，不写注册表 |
-| 安装版 | `小黑窝聊天室安装程序.exe` | 安装到本机，生成开始菜单与桌面快捷方式 |
+| 免安装版 | [小黑窝聊天室.exe](client/小黑窝聊天室.exe) | 下载后直接双击运行，不写注册表 |
+| 安装版 | [小黑窝聊天室安装程序.exe](client/小黑窝聊天室安装程序.exe) | 安装到本机，生成开始菜单与桌面快捷方式 |
 
-- 下载地址：[Releases 页面](https://gitee.com/leader-mc/xiaoheiwo/releases)
+- 直接下载：点击上表文件名即可；也可在本仓库 `client/` 目录里下载
 - 系统要求：Windows 10 / 11（64 位）
 - 若启动后白屏，请先安装 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)
 - 首次运行如被 SmartScreen 拦截，选择「更多信息 → 仍要运行」
