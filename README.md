@@ -106,6 +106,7 @@
 | 湘竹会馆 | 罗小黑主题同人会馆，原创设定与作品 | https://www.xzhg.top |
 | 拾灵论坛 | 罗小黑粉丝同人交流论坛 | https://bbs.umrca.com |
 | hei-web | 罗小黑主题多功能站点（开发中） | https://bctzl.dpdbs.org |
+| 西木会馆 | 同人交流站点，人类妖精共此门，众生之门 | https://huiguan.iridescently.cn/ |
 
 欢迎同好站点互换友链，可在 Issues 里留下站点名称、简介与地址。
 
