@@ -84,17 +84,21 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://space.bilibili.com/3546612500531513"><img src="assets/dev/tuanzhangmc.png" width="72" alt="团长MC"></a><br>
       <b>团长MC</b><br><sub>主开发者</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://space.bilibili.com/6646656"><img src="assets/dev/xiaorong.png" width="72" alt="河亦"></a><br>
-      <b>河亦</b><br><sub>开发者</sub>
+      <b>河亦</b><br><sub>开发者 · 拾灵论坛站长</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://space.bilibili.com/1074586668"><img src="assets/dev/xianyu.png" width="72" alt="闲鱼茶酱呀"></a><br>
       <b>闲鱼茶酱呀</b><br><sub>开发者</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/dev/jialin.png" width="72" alt="佳霖"><br>
+      <b>佳霖</b><br><sub>西木会馆馆长</sub>
     </td>
   </tr>
 </table>
