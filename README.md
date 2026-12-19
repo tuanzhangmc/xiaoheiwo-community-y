@@ -97,7 +97,7 @@
       <b>闲鱼茶酱呀</b><br><sub>开发者</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://www.douyin.com/user/JiaLinkuo"><img src="assets/dev/jialin.png" width="72" alt="佳霖"></a><br>
+      <a href="https://www.douyin.com/user/MS4wLjABAAAAxbhDV5TW2Ftmcw_OfT5TeVwWdrJTj_XpJ9CR1ANn9AAgTVnQHrMwN6w15xpIaVDx"><img src="assets/dev/jialin.png" width="72" alt="佳霖"></a><br>
       <b>佳霖</b><br><sub>西木会馆馆长</sub>
     </td>
   </tr>
